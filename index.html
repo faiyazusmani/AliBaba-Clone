@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="back">
+
+        <header class="navbar">
+            <div class="navbar-left">
+                <div class="logo">
+                    <span>
+                        <img src="images/Alibaba.png" alt="Alibaba.com Logo" class="logo">
+                    </span>
+                </div>
+                <!-- Hamburger Button -->
+                <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+            <div class="navbar-right">
+                <div class="nav">
+                    <span class="deliver">
+                        Deliver to: <img id="flg " src="https://s.alicdn.com/@icon/flag/assets/in.png" alt="indian flag"
+                            style="height: 20px;"> IN
+                    </span>
+                    <span class="material-symbols-outlined">
+                        language
+                    </span>
+                    <a href="#">English-INR</a>
+                    <i class="fa-solid fa-cart-arrow-down"></i>
+                    <i class="fa-regular fa-user"></i>
+                    <a href="#">Sign in</a>
+                    <button class="account">Create account</button>
+                </div>
+            </div>
+        </header>
+
+
+        <div class="nav-links mobile-hideable">
+            <div id="div1">
+                <i class="fa-solid fa-bars"></i> <a href="#" class="cat-link">All categories</a>
+                <a href="#" class="cat-link">Find factories</a>
+                <a href="#" class="cat-link">Order protections</a>
+            </div>
+            <div id="div2">
+                <a href="#">Buyer Central</a>
+                <a href="#">Help Center</a>
+                <a href="#">App & extension</a>
+                <a href="#">Sell on Alibaba.com</a>
+            </div>
+        </div>
+
+        <main>
+            <div class="main-menu mobile-hideable">
+                <a id="menu1" href="#">AI Mode</a> |
+                <a id="menu1" href="#" class="active">Products</a>
+                <a id="menu1" href="#">Manufacturers</a>
+                <a id="menu1" href="#">Worldwide</a>
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="iphones 17 pro max" class="search-input">
+                <div class="image-search">
+                    <button class="search-btn"> <i id="iconsearch" class="fa-solid fa-magnifying-glass"></i>
+                    Search</button>
+                    <span class="image-search-text">Image Search</span>
+                </div>
+            </div>
+    </div>
+
+    </main>
+    <div id="div-3" class="mobile-hideable">
+        <div id="con-1">
+            <span>Welcome to Alibaba.com</span>
+        </div>
+        <div id="div-p">
+            <img class="bimg "
+                src="//s.alicdn.com/@img/imgextra/i2/O1CN01RKffZC1rj59gXGbin_!!6000000005666-2-tps-84-84.png"
+                alt="Decorative image"><span> for Quotation</span> |
+            <img class="bimg "
+                src="//s.alicdn.com/@img/imgextra/i2/O1CN018gL1Nh1d9RlzhRg1U_!!6000000003693-2-tps-84-84.png"
+                alt="Decorative image"><span>Top Ranking</span>|
+            <img class="bimg "
+                src="//s.alicdn.com/@img/imgextra/i1/O1CN01EPtAbw1cBRppJJnfZ_!!6000000003562-2-tps-84-84.png"
+                alt="Decorative image"><span>fast customization</span>|
+        </div>
+
+    </div>
+
+
+    <div class="big-contener">
+        <!-- Categories Sidebar -->
+        <div class="cat-sidebar">
+            <div class="cat-item active">
+                <span class="cat-icon">☆</span>
+                <span class="cat-text">Categories for you</span>
+                <span class="cat-arrow">›</span>
+            </div>
+            <div class="cat-item">
+                <span class="cat-icon">👗</span>
+                <span class="cat-text">Apparel & Accessories</span>
+                <span class="cat-arrow">›</span>
+            </div>
+            <div class="cat-item">
+                <span class="cat-icon">📱</span>
+                <span class="cat-text">Consumer Electronics</span>
+                <span class="cat-arrow">›</span>
+            </div>
+            <div class="cat-item">
+                <span class="cat-icon">🏷️</span>
+                <span class="cat-text">Sports & Entertainment</span>
+                <span class="cat-arrow">›</span>
+            </div>
+            <div class="cat-item">
+                <span class="cat-icon">💄</span>
+                <span class="cat-text">Beauty</span>
+                <span class="cat-arrow">›</span>
+            </div>
+            <div class="cat-item">
+                <span class="cat-icon">💎</span>
+                <span class="cat-text">Jewelry, Eyewear & Watches</span>
+                <span class="cat-arrow">›</span>
+            </div>
+            <div class="cat-more">▼</div>
+        </div>
+
+        <!-- Frequently Searched Cards -->
+        <div class="freq-card">
+            <div class="freq-header">
+                <p class="freq-title">Frequently searched</p>
+                <p class="freq-sub">Smart TVs</p>
+            </div>
+            <img src="images/tv.png" alt="Smart TVs" class="freq-img">
+        </div>
+
+        <div class="freq-card">
+            <div class="freq-header">
+                <p class="freq-title">Frequently searched</p>
+                <p class="freq-sub">Electric Cars</p>
+            </div>
+            <img src="images/car.png" alt="Electric Cars" class="freq-img">
+        </div>
+
+        <div class="freq-card">
+            <div class="freq-header">
+                <p class="freq-title">Frequently searched</p>
+                <p class="freq-sub">Evening Dresses</p>
+            </div>
+            <img src="images/dresh.avif" alt="Evening Dresses" class="freq-img">
+        </div>
+
+        <!-- Hot Picks Card -->
+        <div class="hotpicks-card">
+            <img src="images/store.png" alt="Hot Picks" class="hotpicks-bg">
+            <div class="hotpicks-content">
+                <h2 class="hotpicks-title">Hot Picks</h2>
+                <button class="hotpicks-btn">View more</button>
+                <div class="hotpicks-dots">
+                    <span class="dot active-dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fast-customization-section">
+        <!-- Yeh left side ka purple box hai -->
+        <div class="fast-cust-left">
+            <div class="fast-cust-icon">✚</div>
+            <h2>Fast customization</h2>
+            <p>Apne custom product ideas ko jaldi aur aasani se banaye</p>
+
+            <div class="fast-cust-features">
+                <div class="feature">
+                    <span class="feature-icon">●</span>
+                    <span>Low MOQ</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">●</span>
+                    <span>14-day dispatch</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">●</span>
+                    <span>True to design</span>
+                </div>
+            </div>
+
+            <button class="explore-btn">Explore now</button>
+        </div>
+
+
+        <div class="fast-cust-products">
+            <div class="product-card">
+                <img src="images/img.avif" alt="Logo/graphic design">
+                <span class="product-label">Logo/graphic design</span>
+                <p class="product-desc">Premium golden 3D printing filament for detailed and durable models.</p>
+                <p class="product-price">₹601.94</p>
+                <p class="product-moq">MOQ: 1</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/img2.avif" alt="Packaging">
+                <span class="product-label">Packaging</span>
+                <p class="product-desc">Soft and cozy designer blanket perfect for home decor.</p>
+                <p class="product-price">₹1,379.83</p>
+                <p class="product-moq">MOQ: 1</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/img3.avif" alt="Packaging">
+                <span class="product-label">Packaging</span>
+                <p class="product-desc">Comfortable and foldable wheelchair with smooth mobility support.</p>
+                <p class="product-price">₹20,928.92</p>
+                <p class="product-moq">MOQ: 1</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/img4.avif" alt="Packaging">
+                <span class="product-label">Packaging</span>
+                <p class="product-desc">High-quality electrical connectors for safe wiring connections.</p>
+                <p class="product-price">₹115.76</p>
+                <p class="product-moq">MOQ: 2</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/img5.avif" alt="Logo/graphic design">
+                <span class="product-label">Logo/graphic design</span>
+                <p class="product-desc">Lightweight and flexible 3D printed shoe sole design.</p>
+                <p class="product-price">₹759.37</p>
+                <p class="product-moq">MOQ: 12</p>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <h2>Recommended for your business</h2>
+    </div>
+
+    <div id="cont"></div>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+        <!-- Top Links Section -->
+        <div class="footer-top">
+            <div class="footer-col">
+                <h3 class="footer-heading">Get support</h3>
+                <a href="#">Help Center</a>
+                <a href="#">Live chat</a>
+                <a href="#">Check order status</a>
+                <a href="#">Refunds</a>
+                <a href="#">Report abuse</a>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Payments and protections</h3>
+                <a href="#">Safe and easy payments</a>
+                <a href="#">Money-back policy</a>
+                <a href="#">On-time shipping</a>
+                <a href="#">After-sales protections</a>
+                <a href="#">Product monitoring services</a>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Source on Alibaba.com</h3>
+                <a href="#">Request for Quotation</a>
+                <a href="#">Membership program</a>
+                <a href="#">Sales tax and VAT</a>
+                <a href="#">Alibaba.com Reads</a>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Sell on Alibaba.com</h3>
+                <a href="#">Start selling</a>
+                <a href="#">Seller Central</a>
+                <a href="#">Become a Verified Supplier</a>
+                <a href="#">Partnerships</a>
+                <a href="#">Download the app for suppliers</a>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Get to know us</h3>
+                <a href="#">About Alibaba.com</a>
+                <a href="#">Corporate responsibility</a>
+                <a href="#">News center</a>
+                <a href="#">Careers</a>
+
+                <h3 class="footer-heading footer-stay">Stay Connected</h3>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-left hide-on-small">
+                <span>Add <a href="#" class="footer-link-underline">Alibaba Lens</a> to Chrome</span>
+                <button class="alibaba-lens-btn"><i class="fa-regular fa-camera"></i> Alibaba Lens</button>
+                <span>Connect on <a href="#" class="footer-link-underline">WhatsApp</a></span>
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="footer-bottom-right">
+                <span class="hide-on-small">Trade on the go with the <a href="#" class="footer-link-underline">Alibaba.com app</a></span>
+                <a href="#"><img src="images/App Store.avif" alt="App Store" class="store-img"></a>
+                <a href="#"><img src="images/play store.avif" alt="Google Play" class="store-img"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const items = document.querySelectorAll('.mobile-hideable');
+            items.forEach(item => {
+                item.classList.toggle('menu-open');
+            });
+            const hamburger = document.getElementById('hamburger');
+            hamburger.classList.toggle('active');
+        }
+    </script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
